@@ -1,3 +1,3 @@
 # SamarthAI
 <br>
-author:piyush
+author:piyush(pipu)
